@@ -91,7 +91,7 @@ export const register: Register = on => {
     const uso = await $.session.usage()
     if (uso.rateLimits.length > 0) await guardar($, uso.rateLimits)
     const lista = await read($, janelas)
-    return { result: { janelas: lista }, content: [{ type: 'text', text: texto(lista, await $.clock.now()) }] }
+    return { result: texto(lista, await $.clock.now()) }
   })
 
   on('session.measure', async ($, e, next) => {

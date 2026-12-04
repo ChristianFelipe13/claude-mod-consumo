@@ -6,10 +6,11 @@ Os números vêm das próprias respostas da API (os mesmos que o Claude Code usa
 
 ## Instalar
 
-Numa sessão do Claude Code, digite:
+Numa sessão do Claude Code, digite os dois comandos, um de cada vez:
 
 ```
-/plugin install consumo --marketplace ChristianFelipe13/claude-mod-consumo
+/plugin marketplace add ChristianFelipe13/claude-mod-consumo
+/plugin install consumo@claude-mod-consumo
 ```
 
-Responda `y` para adicionar o marketplace e escolha o escopo "user" para valer em todas as sessões.
+Escolha o escopo "user" para valer em todas as sessões. Depois reinicie o Claude Code.

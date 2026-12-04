@@ -1,0 +1,7 @@
+{
+  "name": "claude-mod-consumo",
+  "owner": { "name": "ChristianFelipe13" },
+  "plugins": [
+    { "name": "consumo", "source": "./", "description": "Uso do limite do Claude na janela de 5 horas e semanal" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "consumo",
+  "version": "0.1.0",
+  "description": "Mostra quanto do limite de uso do Claude já foi gasto na janela de 5 horas e na semanal",
+  "types": "./types/index.d.ts",
+  "license": "MIT",
+  "author": {
+    "name": "ChristianFelipe13"
+  }
+}
